@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #004aad;
+    --primary-hover: #003b8a;
+    --warning-color: #f7c948;
+    --text-color: #333;
+    --bg-color: #f5f7fb;
+    --white: #fff;
+    --border-radius: 14px;
+    --transition: 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+
+.simple-dashboard {
+    max-width: 950px;
+    margin: 40px auto;
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 85vh;
+}
+
+
+.dashboard-header {
+    background: linear-gradient(135deg, var(--primary-color), #0069d9);
+    color: var(--white);
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.dashboard-header h1 {
+    font-weight: 600;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.dashboard-header p {
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+
+.dashboard-main {
+    padding: 40px 35px;
+    flex: 1;
+}
+
+
+.status-alert {
+    display: flex;
+    align-items: flex-start;
+    background: #fffbe6;
+    border-left: 6px solid var(--warning-color);
+    border-radius: var(--border-radius);
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.status-alert .alert-icon {
+    font-size: 1.8rem;
+    color: #d48806;
+    margin-right: 15px;
+}
+
+.status-alert h3 {
+    font-weight: 600;
+    color: #8c6c00;
+    margin-bottom: 6px;
+}
+
+.status-alert p {
+    color: #5b4a00;
+    font-size: 0.95rem;
+}
+
+.action-card {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    padding: 30px;
+    transition: var(--transition);
+}
+
+.action-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.card-icon {
+    text-align: center;
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.card-content h3 {
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    text-align: center;
+    font-size: 0.96rem;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+
+.features-list {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.feature i {
+    color: var(--primary-color);
+}
+
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--white);
+    background-color: var(--primary-color);
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: var(--transition);
+}
+
+.btn:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-2px);
+}
+
+.btn-large {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+
+.help-text {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+.help-text i {
+    color: var(--primary-color);
+}
+
+
+.loading-redirect {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.spinner {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+
+.dashboard-footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #eee;
+    background: #fafafa;
+}
+
+.logout-link {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.logout-link:hover {
+    color: var(--primary-hover);
+}
+
+
+@media (max-width: 768px) {
+    .dashboard-main {
+        padding: 25px 20px;
+    }
+
+    .features-list {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .dashboard-header h1 {
+        font-size: 1.5rem;
+    }
+}
