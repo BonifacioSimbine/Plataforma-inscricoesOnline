@@ -33,27 +33,42 @@ Digitalizar e automatizar o processo de inscricoes, reduzindo trabalho manual, e
 
 O peojecto segue o padrao **MVC(Model-View-Controller)**, utilizando boas practicas.
 
-**Estrutura Principal**
-  app/
-   |--Models
-   |--Http/
-    |--Controllers
-    |--Midleware
-  resources/
-    |--Views
-        |--auth
-        |--candidato
-        |--Configuracoes
-        |--dashboard
-        |--documentos
-        |--inscricao
-        |--pagamentos
-        |--resultados
-  routes/
-    |--web.php
-    |--console.php
-  public/
-    |--documentos
+ **Estrutura Principal**
+
+```text
+
+app/
+ ├── Models/
+ │    ├── User.php
+ │    ├── Candidato.php
+ │    ├── Inscricao.php
+ │    ├── Pagamento.php
+ │    └── Documento.php
+ │
+ ├── Http/
+ │    ├── Controllers/
+ │    │    ├── Auth/
+ │    │    ├── Candidato/
+ │    │    ├── Inscricao/
+ │    │    ├── Pagamento/
+ │    │    ├── Documento/
+ │    │    └── Admin/
+ │    │
+ │    ├── Middleware/
+ │    │    ├── IsAdmin.php
+resources/
+ └── views/
+      ├── auth/
+      ├── candidato
+      ├── configuracoes
+      ├── dashboard
+      ├── documentos
+      ├── configuracoes
+      ├── estado
+      ├── inscricao
+
+      
+```
 
 ## Tecnologias Utilizadas
 
